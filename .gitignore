@@ -1,0 +1,11 @@
+﻿# Never publish local Android configuration or signing material.
+**/local.properties
+**/*.jks
+**/*.keystore
+**/*.p12
+**/*.pfx
+**/key.properties
+**/signing.properties
+spades-release*
+**/.gradle/
+**/build/
